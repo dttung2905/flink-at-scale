@@ -46,6 +46,7 @@ Are you new to the world of stream data processing ? Or are you looking for refe
 1. [Palo Alto Network](#palo-alto-network)
 1. [Pinterest](#pinterest)
 1. [Reddit](#reddit)
+1. [Rippling](#rippling)
 1. [Rivian Volkswagen](#rivian-volkswagen)
 1. [Salesforce](#salesforce)
 1. [Sharechat](#sharechat)
@@ -225,6 +226,7 @@ Are you new to the world of stream data processing ? Or are you looking for refe
 
 ## Pinterest
 
+- [Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure at Scale](https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471) - `2026` - :books:
 - [FlinkSQL Powered Asynchronous Data Processing in Pinterest’s Rule Engine Platform](https://current.confluent.io/post-conference-videos-2025/flinksql-powered-asynchronous-data-processing-in-pinterests-rule-engine-platform-lnd25) - `2025` - :studio_microphone:
 - [Building a scalable and efficient real-time event counter framework with Flink(SQL) and Kafka](https://current.confluent.io/post-conference-videos-2025/building-a-scalable-and-efficient-real-time-event-counter-framework-with-flink-sql-and-kafka-lnd25) - `2025` - :studio_microphone:
 - [Customize Flink for Pinterest User Cases at Scale](https://www.ververica.academy/courses/3d163483-5040-4d60-b5b3-755c3277edf7/activities/3c56d732-b68d-457b-937c-d428fb93bef5) - `2024` - :studio_microphone:
@@ -234,6 +236,9 @@ Are you new to the world of stream data processing ? Or are you looking for refe
 - [Unified Flink Source at Pinterest: Streaming Data Processing](https://medium.com/pinterest-engineering/unified-flink-source-at-pinterest-streaming-data-processing-c9d4e89f2ed6) - `2021` - :books:
 - [Faster Flink adoption with self-service diagnosis tool at Pinterest](https://medium.com/pinterest-engineering/faster-flink-adoption-with-self-service-diagnosis-tool-at-pinterest-50a07143f444) - `2021` - :books:
 - [Real-time experiment analytics at Pinterest using Apache Flink](https://medium.com/pinterest-engineering/real-time-experiment-analytics-at-pinterest-using-apache-flink-841c8df98dc2) - `2019` - :books:
+
+## Rippling
+- [Eliminating Data Skew in Flink: 27% Faster Processing and $1M in Annual Savings](https://www.rippling.com/blog/eliminating-data-skew-in-flink) - `2026` - :books:
 
 ## Rivian Volkswagen
 - [Powering Real-Time Vehicle Intelligence at Rivian with Apache Flink](https://current.confluent.io/post-conference-videos-25/powering-real-time-vehicle-intelligence-at-rivian-with-apache-flink-e-nola25) - `2025` - :studio_microphone:
