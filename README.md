@@ -171,6 +171,7 @@ Are you new to the world of stream data processing ? Or are you looking for refe
 
 ## LinkedIn
 
+- [Ultra Large Scale Evolution: Flink SQL at Million Scale QPS and 10TB State](https://www.youtube.com/watch?v=dlSw2dR0NJY&t=5482s) - `2026` - :studio_microphone:
 - [Flink Issues Classification Engine](https://www.youtube.com/watch?v=CCby-JPjeHI&t=4416s) - `2026` - :studio_microphone:
 - [Flink Beyond Streaming: Building a Production-Ready Batch Platform at LinkedIn](https://current.confluent.io/post-conference-videos-26/flink-beyond-streaming-building-a-productionready-batch-platform-at-linkedin-ldn26) - `2026` - :studio_microphone:
 - [Powering Stateful Joins at Scale with Flink SQL at Linkedin](https://www.youtube.com/watch?v=4PZYIuMR3GE&t=4200s) - `2026` - :studio_microphone:
